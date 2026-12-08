@@ -1,0 +1,52 @@
+# Sanal ortamlar ve Python önbelleği
+.venv*/
+venv*/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Harici depolar ve masaüstü uygulaması
+/Restormer/
+/CodeFormer/
+/yuz_masaustu/
+
+# Yerel girdiler ve üretilen çıktılar
+/net/
+/hareket/
+/gaussian/
+/referans/
+/zor_ornekler/
+/sonuclar/
+/video_bulanik_sonuc/
+/veri/
+/data/
+/datasets/
+/weights/
+/runs/
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.webp
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.csv
+*.pdf
+
+# Model ağırlıkları ve yerel kimlik bilgileri
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+credentials*
+hosts.yml
